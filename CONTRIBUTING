@@ -1,0 +1,45 @@
+# Contribuire a UpWheel
+
+Linee guida minime per tenere ordinato il lavoro tra firmware, hardware e app.
+
+## Struttura del progetto
+
+```
+code/                        # Firmware ESP32
+hardware/cerioPCB/            # Schemi e PCB
+docs/                         # Documentazione, datasheet, requisiti
+resources/                    # Immagini, risorse varie
+```
+
+Se sposti o rinomini una cartella, aggiorna anche il README principale: deve sempre rispecchiare la struttura reale.
+
+## Branch e commit
+
+- `main` è il branch stabile: non si fa push diretto, solo tramite Pull Request.
+- Un branch per ogni funzionalità o fix, con nome descrittivo:
+  - `firmware/<cosa>` (es. `firmware/gps-fallback`)
+  - `hardware/<cosa>` (es. `hardware/driver-motori-v2`)
+  - `app/<cosa>` (es. `app/schermata-batteria`)
+- Commit brevi e chiari, in italiano o inglese ma coerenti nel tempo (es. `firmware: aggiunge fail-safe perdita segnale`).
+
+## Pull Request
+
+- Descrivi cosa cambia e perché.
+- Se tocchi firmware **e** hardware (es. nuovo sensore), segnala entrambe le parti coinvolte nella descrizione della PR, così chi lavora sull'altra parte può verificare la compatibilità.
+- Testa il fail-safe (perdita segnale, batteria scarica) prima di aprire la PR se il cambiamento tocca `failsafe/` o l'alimentazione.
+
+## Divisione dei ruoli (riferimento)
+
+- **Daniele Cerioli** – Elettronica e firmware (PCB, ESP32, sensori, motori, alimentazione)
+- **Andrei Corduneanu** – Project management, logica di controllo, comunicazione, integrazione
+- **Simone Panelli** – App smartphone, comandi vocali, interfaccia accessibile
+
+## Issue
+
+Usa le Issue di GitHub per:
+- bug riscontrati durante i test (indica hardware/firmware/app coinvolti)
+- funzionalità da pianificare verso le milestone (vedi documentazione di progetto)
+
+## Licenza
+
+Verifica di aver letto e di essere d'accordo con la licenza del progetto (file `LICENSE`) prima di contribuire con codice o schemi.

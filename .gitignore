@@ -1,0 +1,43 @@
+# --- Sistema operativo ---
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# --- Editor ---
+.vscode/
+.idea/
+*.swp
+
+# --- Arduino / PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.hex
+*.bin
+*.elf
+*.map
+
+# --- ESP-IDF ---
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# --- KiCad (hardware/PCB) ---
+*-backups/
+*.bak
+*.lck
+fp-info-cache
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# --- App (se Android/Kotlin) ---
+*.apk
+.gradle/
+local.properties
+
+# --- Varie ---
+*.log
+.env

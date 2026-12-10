@@ -1,10 +1,6 @@
-# ⚙️ UpWheel
+# 🦼 UpWheel
 
-![Status](https://img.shields.io/badge/Status-WIP-E74C3C?style=flat&logo=git&logoColor=white)
-![Hardware](https://img.shields.io/badge/PCB-Custom-E7352C?style=flat&logo=kicad&logoColor=white)
-![Firmware](https://img.shields.io/badge/Firmware-C%2FC%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Dragonyx118-181717?style=flat&logo=github&logoColor=white)
-![License](https://img.shields.io/badge/License-TBD-lightgrey?style=flat)
+[![Status](https://img.shields.io/badge/Status-WIP-E74C3C?style=flat&logo=git&logoColor=white)](#stato-del-progetto) [![Hardware](https://img.shields.io/badge/PCB-Custom-E7352C?style=flat&logo=kicad&logoColor=white)](#stack-tecnico) [![Firmware](https://img.shields.io/badge/Firmware-C%2FC%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)](#stack-tecnico) [![GitHub](https://img.shields.io/badge/GitHub-Dragonyx118-181717?style=flat&logo=github&logoColor=white)](https://github.com/Dragonyx118) [![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat)](LICENSE)
 
 **Mobilità autonoma per tutti** — carrozzina intelligente open source, economica e controllabile da joystick, radiocomando e app.
 
@@ -33,12 +29,12 @@ Docente tutor: Arcangelo Sorvillo · Cliente/partner: Zero Barriere Crema
 
 ## Requisiti target
 
-| Requisito | Target |
-|---|---|
-| Costo totale componenti | ≤ 100 € |
-| Latenza comando → azione | < 250 ms |
-| Autonomia batteria | ≥ 60 min |
-| Portata | ≥ 20 m indoor |
+| Requisito                | Target        |
+| ------------------------ | ------------- |
+| Costo totale componenti  | ≤ 100 €       |
+| Latenza comando → azione | < 250 ms      |
+| Autonomia batteria       | ≥ 60 min      |
+| Portata                  | ≥ 20 m indoor |
 
 ## Stack tecnico
 
@@ -51,11 +47,13 @@ Docente tutor: Arcangelo Sorvillo · Cliente/partner: Zero Barriere Crema
 ## Struttura del progetto
 
 ```
-/firmware     # Firmware ESP32 (controllo motori, sensori, fail-safe)
-/app          # App smartphone (comandi, stato, comandi vocali)
-/pcb          # Schemi elettrici e progetti PCB
-/docs         # Documentazione, requisiti, project charter
+code/UpWheel-Controller/              # Firmware ESP32 (controllo motori, sensori, fail-safe)
+hardware/cerioPCB/upWheelController/  # Schemi elettrici e progetti PCB
+docs/datasheet/                       # Documentazione, datasheet componenti
+resources/                            # Immagini e risorse varie
 ```
+
+> App smartphone: ancora da aggiungere al repo. Quando viene creata, documenta qui il percorso (es. `app/`).
 
 ## Stato del progetto
 
@@ -67,7 +65,7 @@ Carrozzina a grandezza reale, certificazione CE/dispositivo medico, navigazione 
 
 ## Licenza
 
-Progetto open source — licenza da definire.
+Progetto open source distribuito con licenza **MIT** — vedi il file [LICENSE](LICENSE).
 
 ## Contatti
 

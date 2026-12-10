@@ -1592,6 +1592,313 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power)
 			(pin_numbers
@@ -1945,10 +2252,22 @@
 		)
 	)
 	(junction
+		(at 194.31 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d2584ed-35c2-4664-b417-5293762a1a81")
+	)
+	(junction
 		(at 111.76 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2beee0fe-7b4a-4bde-95f8-bab553b5eea4")
+	)
+	(junction
+		(at 215.9 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7733af58-4452-4c32-a366-942a5a37ea9b")
 	)
 	(wire
 		(pts
@@ -1979,6 +2298,16 @@
 			(type default)
 		)
 		(uuid "0b743fb1-2029-4ceb-b8ba-40ad418634cb")
+	)
+	(wire
+		(pts
+			(xy 215.9 72.39) (xy 214.63 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c3320a1-285c-4ab8-be9b-3b8142269aaf")
 	)
 	(wire
 		(pts
@@ -2052,6 +2381,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 72.39) (xy 194.31 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "239c297f-904e-4ce5-8ee0-ec1addfe3949")
+	)
+	(wire
+		(pts
 			(xy 114.3 107.95) (xy 116.84 107.95)
 		)
 		(stroke
@@ -2082,6 +2421,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 80.01) (xy 154.94 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29726144-9fce-4761-9c8d-bacc204a2445")
+	)
+	(wire
+		(pts
 			(xy 114.3 85.09) (xy 116.84 85.09)
 		)
 		(stroke
@@ -2089,6 +2438,16 @@
 			(type default)
 		)
 		(uuid "2b8eb09b-ccef-49c6-9a24-7e20a9212159")
+	)
+	(wire
+		(pts
+			(xy 215.9 77.47) (xy 215.9 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "324091b7-829e-43a8-85d1-0d39c42104da")
 	)
 	(wire
 		(pts
@@ -2169,6 +2528,16 @@
 			(type default)
 		)
 		(uuid "5802dae8-405b-423f-9cdb-024e3dc040d2")
+	)
+	(wire
+		(pts
+			(xy 194.31 72.39) (xy 194.31 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "588a42db-76aa-490a-9621-d4cca114a798")
 	)
 	(wire
 		(pts
@@ -2322,6 +2691,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 72.39) (xy 207.01 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0128870-77d3-4c10-8ef9-cddc1af94c53")
+	)
+	(wire
+		(pts
 			(xy 88.9 63.5) (xy 88.9 74.93)
 		)
 		(stroke
@@ -2339,6 +2718,16 @@
 			(type default)
 		)
 		(uuid "a3c80427-3ec8-47d1-ac67-0432587a6457")
+	)
+	(wire
+		(pts
+			(xy 215.9 77.47) (xy 157.48 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b71437b7-db9e-4797-844b-94343cf37cd9")
 	)
 	(wire
 		(pts
@@ -2382,7 +2771,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 77.47) (xy 157.48 77.47)
+			(xy 223.52 77.47) (xy 215.9 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2422,7 +2811,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 80.01) (xy 154.94 80.01)
+			(xy 223.52 80.01) (xy 194.31 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2641,7 +3030,7 @@
 		(uuid "5b3b8359-7535-420e-966d-7a14131f6051")
 	)
 	(label "GND"
-		(at 186.69 80.01 0)
+		(at 220.98 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2701,7 +3090,7 @@
 		(uuid "77e47d8e-9724-401e-a42f-c2b4302623d1")
 	)
 	(label "5V"
-		(at 186.69 77.47 0)
+		(at 220.98 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2978,7 +3367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 220.98 114.3 0)
 			(effects
 				(font
@@ -3099,6 +3488,83 @@
 			(project ""
 				(path "/23dd107e-66ce-4bd5-954a-f3e2a877c99c"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 200.66 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f051acf-f7da-469e-b889-40cd5cdeb907")
+		(property "Reference" "D1"
+			(at 199.0725 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 199.0725 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm"
+			(at 200.66 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 200.66 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 200.66 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "332cf3e1-3e2e-400b-bbcb-dfe25c2ccd32")
+		)
+		(pin "1"
+			(uuid "ccc11e11-685b-4027-ab33-2089d9c9dadd")
+		)
+		(instances
+			(project ""
+				(path "/23dd107e-66ce-4bd5-954a-f3e2a877c99c"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -3234,35 +3700,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 194.31 77.47 0)
+		(lib_id "Device:R")
+		(at 210.82 72.39 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "530d227d-545d-48b9-9895-a597d09f89f3")
-		(property "Reference" "J3"
-			(at 195.58 77.4699 0)
+		(uuid "425b1cbe-4ecb-4335-aa9b-5b040b3ef6ab")
+		(property "Reference" "R1"
+			(at 210.82 66.04 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Alim"
-			(at 195.58 80.0099 0)
+		(property "Value" "220 Ohm"
+			(at 210.82 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 194.31 77.47 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 210.82 74.168 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3271,7 +3735,77 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 194.31 77.47 0)
+			(at 210.82 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 210.82 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0e8b810d-dcca-4eac-9610-099650765e85")
+		)
+		(pin "2"
+			(uuid "992e8ea7-2009-4560-8a24-92b3c9a4f68f")
+		)
+		(instances
+			(project ""
+				(path "/23dd107e-66ce-4bd5-954a-f3e2a877c99c"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 228.6 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "530d227d-545d-48b9-9895-a597d09f89f3")
+		(property "Reference" "J3"
+			(at 229.87 77.4699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Alim"
+			(at 229.87 80.0099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 228.6 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3280,7 +3814,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 194.31 77.47 0)
+			(at 228.6 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
