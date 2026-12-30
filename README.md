@@ -53,7 +53,7 @@ docs/datasheet/                       # Documentazione, datasheet componenti
 resources/                            # Immagini e risorse varie
 ```
 
-> App smartphone: ancora da aggiungere al repo. Quando viene creata, documenta qui il percorso (es. `app/`).
+> App smartphone: ancora da aggiungere al repo.
 
 ## Stato del progetto
 
